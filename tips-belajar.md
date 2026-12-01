@@ -14,3 +14,7 @@ Gunakan format:
 
 - Tips belajar IT versimu.
 -->
+
+## Raka
+
+- Setelah mempelajari satu konsep, coba satu latihan kecil dan catat hasilnya.
